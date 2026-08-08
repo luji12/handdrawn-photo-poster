@@ -1,0 +1,4 @@
+interface:
+  display_name: "照片邮签拼贴"
+  short_description: "将照片重点转为高饱和几何邮签并叠加回原照的编辑作品"
+  default_prompt: "使用 $handdrawn-photo-poster 将这张照片改成居中几何邮签拼贴。"
